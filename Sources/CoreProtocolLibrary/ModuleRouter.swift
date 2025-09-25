@@ -2,7 +2,7 @@ import Foundation
 
 /// 模块注册中心（Router）
 public final class ModuleRouter {
-    public static let shared = ModuleRouter()
+    @MainActor public static let shared = ModuleRouter()
     private init() {}
 
     private var modules: [String: Any] = [:]
